@@ -2,10 +2,6 @@
 
 Data mining course project (web-based data collection, end-to-end analysis).
 
-- **Team members:** Alime KILINÇ
-- **Course / instructor:** CENG 3521 Data Mining / Bekir Taner Dinçer
-- **Submission date:** 08.12.2026
-
 ## 1. Research question
 
 Can the location and the recording/measurement features of cataloged earthquakes in Türkiye and its surroundings (2015–2025) predict whether an earthquake is **strong** (magnitude ≥ 4.5)?
