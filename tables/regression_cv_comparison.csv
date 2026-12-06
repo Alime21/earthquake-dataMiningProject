@@ -1,0 +1,5 @@
+model,MAE,RMSE,R2,best parameters
+Baseline: always mean,0.283 ± 0.022,0.421 ± 0.025,-0.026 ± 0.021,
+Baseline: always median,0.270 ± 0.019,0.427 ± 0.034,-0.057 ± 0.054,
+Ridge regression (tuned),0.200 ± 0.019,0.276 ± 0.040,0.548 ± 0.135,{'model__alpha': 0.1}
+Random forest regressor (tuned),0.183 ± 0.011,0.254 ± 0.036,0.620 ± 0.108,"{'model__max_depth': 10, 'model__min_samples_leaf': 1}"

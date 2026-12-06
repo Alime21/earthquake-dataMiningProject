@@ -1,0 +1,26 @@
+column,type,description,role
+time,datetime (UTC),Origin time of the event,metadata (used to derive day_night)
+latitude,float (degrees),Epicenter latitude,predictor
+longitude,float (degrees),Epicenter longitude,predictor
+depth,float (km),Depth of the event,predictor
+mag,float,Magnitude of the event,TARGET SOURCE (not a predictor)
+magType,category,Method used to calculate the magnitude,"predictor (leakage risk, discussed in report)"
+nst,float (count),Number of seismic stations used to locate the event,predictor
+gap,float (degrees),Largest azimuthal gap between stations,predictor
+dmin,float (degrees),Distance from epicenter to nearest station,predictor
+rms,float (seconds),Root-mean-square travel time residual,predictor
+net,category,Network that provided the preferred solution,excluded (constant column: only one value in the data)
+id,string,Unique event identifier,identifier
+updated,datetime (UTC),Last time the record was updated,metadata (excluded: known only after the event)
+place,string,Text description of the location,metadata (country will be derived from it)
+type,category,"Type of event (earthquake, explosion, ...)",excluded (constant column: only one value in the data)
+horizontalError,float (km),Uncertainty of the horizontal location,predictor candidate
+depthError,float (km),Uncertainty of the depth,predictor candidate
+magError,float,Uncertainty of the magnitude,excluded (comes from magnitude calculation)
+magNst,float (count),Number of stations used for the magnitude,excluded (comes from magnitude calculation)
+status,category,automatic or reviewed,excluded (constant column: only one value in the data)
+locationSource,category,Network that provided the location,metadata (similar to net)
+magSource,category,Network that provided the magnitude,metadata (similar to net)
+country,category,From the text after the last comma in place; Turkish regional names merged into Turkey; rare values grouped as Other,predictor (derived)
+day_night,category,"day = 06:00-17:59 at UTC+3, otherwise night (approximate local time)",predictor (derived)
+high_mag,binary 0/1,"1 if mag >= 4.5, otherwise 0",TARGET

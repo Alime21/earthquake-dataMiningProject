@@ -1,0 +1,4 @@
+model,MAE,RMSE,R2
+Baseline: always mean,0.253,0.358,-0.035
+Ridge regression,0.195,0.272,0.4
+Random forest regressor [PRIMARY],0.187,0.252,0.487

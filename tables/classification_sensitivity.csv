@@ -1,0 +1,5 @@
+predictors,F1,ROC-AUC
+All 12 predictors,0.653 ± 0.074,0.842 ± 0.034
+Without nst,0.632 ± 0.123,0.819 ± 0.058
+Without magType,0.618 ± 0.036,0.815 ± 0.025
+Without nst and magType,0.585 ± 0.047,0.787 ± 0.036

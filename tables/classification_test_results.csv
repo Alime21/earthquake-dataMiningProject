@@ -1,0 +1,6 @@
+model,accuracy,precision,recall,F1,ROC-AUC,PR-AUC
+Baseline: majority class,0.75,0.0,0.0,0.0,0.5,0.25
+Logistic regression,0.826,0.621,0.778,0.69,0.906,0.829
+Decision tree,0.737,0.483,0.772,0.594,0.842,0.76
+Random forest [PRIMARY],0.821,0.621,0.728,0.67,0.899,0.819
+Random forest without nst and magType,0.815,0.633,0.617,0.625,0.846,0.7

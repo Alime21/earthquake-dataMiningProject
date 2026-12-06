@@ -1,0 +1,10 @@
+variable,n,shapiro_W,p_value,normal_at_0.05
+latitude,1670,0.9621,1.80e-20,False
+longitude,1670,0.909,1.80e-30,False
+depth,1670,0.3765,7.19e-60,False
+nst,780,0.8566,4.93e-26,False
+gap,1598,0.8958,1.38e-31,False
+dmin,1598,0.9533,3.59e-22,False
+rms,1670,0.9827,2.53e-13,False
+horizontalError,1670,0.9925,1.75e-07,False
+depthError,1670,0.756,2.90e-44,False

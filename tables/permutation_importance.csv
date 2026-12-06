@@ -1,0 +1,13 @@
+feature,importance_mean,importance_std
+magType,0.0912,0.0123
+nst,0.0873,0.0126
+depthError,0.0269,0.0059
+gap,0.0128,0.0046
+horizontalError,0.0083,0.0045
+rms,0.003,0.0017
+dmin,0.0026,0.002
+country,0.0017,0.0007
+day_night,0.0016,0.0008
+depth,0.0014,0.0004
+longitude,0.0007,0.001
+latitude,0.0005,0.0013

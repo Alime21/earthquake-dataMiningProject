@@ -1,0 +1,5 @@
+scenario,ARI_vs_reference,silhouette
+"(a) random starts, mean of 10",0.754,
+"(a) random starts, worst of 10",0.275,
+(b) log transformation,0.265,0.162
+(c) without depth and depthError,0.464,0.212

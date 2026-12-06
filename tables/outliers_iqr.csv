@@ -1,0 +1,10 @@
+variable,lower_fence,upper_fence,n_flagged,percent_flagged
+latitude,34.406,41.016,43,2.6
+longitude,12.511,53.414,0,0.0
+depth,10.0,10.0,695,41.6
+nst,-30.5,141.5,23,2.9
+gap,-13.5,134.5,50,3.1
+dmin,-0.232,1.854,38,2.4
+rms,0.18,1.38,17,1.0
+horizontalError,0.881,7.631,12,0.7
+depthError,-2.044,8.427,39,2.3

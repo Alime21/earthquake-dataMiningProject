@@ -1,0 +1,19 @@
+{
+  "numeric": [
+    "latitude",
+    "longitude",
+    "depth",
+    "nst",
+    "gap",
+    "dmin",
+    "rms",
+    "horizontalError",
+    "depthError"
+  ],
+  "categorical": [
+    "magType",
+    "country",
+    "day_night"
+  ],
+  "target": "high_mag"
+}
